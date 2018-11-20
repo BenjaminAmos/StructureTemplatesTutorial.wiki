@@ -35,13 +35,13 @@ This sub-tree shows a list of all the spawnable templates.
 If one is selected, then pressing the "Get Item" button should place a spawner for that template in your inventory.
 
 *NOTE: The image below shows templates from the Gooey's Quests module.*
-![An image of the blocks tree, showing the multitude of built-in blocks](Images/ToolboxUI-Spawner.PNG)
+![An image of the structure spawner tree, showing a multitude of template spawners](Images/ToolboxUI-Spawner.PNG)
 
 #### Structure Templates sub-tree
 This sub-tree shows a list of all the templates currently loaded.
 If one is selected, then pressing the "Get Item" button should place a StructureTemplateGenerator in your inventory.
 
 *NOTE: The image below shows templates from the Gooey's Quests module.*
-![An image of the blocks tree, showing the multitude of built-in blocks](Images/ToolboxUI-Templates.PNG)
+![An image of the structure templates tree, showing a multitude of templates](Images/ToolboxUI-Templates.PNG)
 
 #### Next: [The wall replacer tool](Wall-Replace-Tool)

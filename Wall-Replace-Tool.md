@@ -1,7 +1,7 @@
 The wall replacer tool allows you to replace a wall with a certain block.
 
 ### Getting the tool
-To obtain the wall replacer, first obtain a toolbox by opening the console using the "\`" key and enter the command `give toolbox`.
+To obtain the wall replacer, first obtain a toolbox (see the [Toolbox](Toolbox-Tool#getting-the-tool) page for more information).
 Then use the toolbox (right-click when it is in your hand) to open the toolbox UI.
 
 To obtain the wall replacer, open the "Structure Template Tools" sub-tree and select the "StructureTemplates:wallreplacer" item. Then press the "Get-Item" button and the wall replacer should be added to your inventory. 
