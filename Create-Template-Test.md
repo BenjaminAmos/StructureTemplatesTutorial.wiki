@@ -19,3 +19,5 @@ placed in your inventory.
 The spawner can be used like any other template spawner, just point it at a block and
 right-click to spawn the template. See [Placing structure templates](Place-Template) for
 more information on using template spawners.
+
+#### Next: [Structure Template JSON](Template-JSON)
