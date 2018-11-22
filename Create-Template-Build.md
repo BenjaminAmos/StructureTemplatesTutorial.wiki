@@ -48,30 +48,30 @@ origin and the sides). These sides should be two blocks in length. There should 
 five-block line across of the back of these sides, so that they are connected in an "n"
 shape.
 
-![See the description above](Images/Template-Create-Step1.PNG)
+![See the description above](Images/Template-Create-Step1.png)
 
 #### Step 2: Raise the walls
 Increase the height of the walls until they are 5 blocks high.
 
-![See the description above](Images/Template-Create-Step2.PNG)
+![See the description above](Images/Template-Create-Step2.png)
 
 #### Step 3: Build the roof
 Build another 5-block line now on the other end of the roof (the front).
 
-![See the description above](Images/Template-Create-Step3-1.PNG)
+![See the description above](Images/Template-Create-Step3-1.png)
 
 Then, fill-in the roof except for a small hole directly above the origin block.
 
-![See the description above](Images/Template-Create-Step3-2.PNG)
+![See the description above](Images/Template-Create-Step3-2.png)
 
 Place a 3x3 region of block in the centre on top of the roof.
 This should leave a one-block gap between the raised centre and the edges of the roof.
 
-![See the description above](Images/Template-Create-Step3-3.PNG)
+![See the description above](Images/Template-Create-Step3-3.png)
 
 #### Step 4: Place the torches
 In front of the shelter, place a torch on each wall 1-block above the ground.
 
-![See the description above](Images/Template-Create-Step4.PNG)
+![See the description above](Images/Template-Create-Step4.png)
 
 #### Next: [Testing the template](Create-Template-Test)
